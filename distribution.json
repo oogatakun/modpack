@@ -92,11 +92,12 @@
           "type": "ForgeMod",
           "artifact": {
             "size": 34610380,
-            "url": "https://raw.githubusercontent.com/oogatakun/modpack/refs/heads/main/servers/numahub-1.20.1/forgemods/optionalon/mchjong-forge-1.20.1-0.11.0.jar",
+            "url": "https://raw.githubusercontent.com/oogatakun/modpack/refs/heads/main/servers/numahub-1.20.1/forgemods/optionaloff/mchjong-forge-1.20.1-0.11.0.jar",
             "MD5": "cc373cdfeecad4b7407a8d2018b1d6e2"
           },
           "required": {
-            "value": false
+            "value": false,
+            "def": false
           }
         },
         {
